@@ -1,0 +1,29 @@
+[
+  {
+    "id": "52c3b70b-a2ef-48b9-b369-a29fb439feb1",
+    "name": "harish",
+    "subjects": {
+      "maths": 90.0,
+      "english": 50.0,
+      "telugu": 80.0
+    }
+  },
+  {
+    "id": "9ee37174-f10a-4ca1-9e62-90959f068aaa",
+    "name": "kalyani",
+    "subjects": {
+      "english": 80.0
+    }
+  },
+  {
+    "id": "262d52e1",
+    "name": "harish",
+    "subjects": {
+      "maths": 100.0,
+      "english": 40.0,
+      "telugu": 80.0,
+      "science": 100.0,
+      "social": 90.0
+    }
+  }
+]
