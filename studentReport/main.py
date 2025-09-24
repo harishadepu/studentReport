@@ -1,4 +1,4 @@
-from grade_manager import GradeManager
+from studentReport.grade_manager import GradeManager
 
 def get_subject_scores():
     subjects = {}

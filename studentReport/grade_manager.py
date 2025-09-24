@@ -1,5 +1,5 @@
 import json
-from student import Student
+from studentReport.student import Student
 
 class GradeManager:
     def __init__(self):
