@@ -24,6 +24,8 @@ class GradeManager:
                 print(f"{subj}: {score}")
             print(f"Average: {student.calculate_average():.2f}")
             print(f"Grade: {student.get_grade()}")
+        else:
+            print("\nStudent not found")
 
     def delete_student(self, student_id):
         self.students = [s for s in self.students if s.id != student_id]
